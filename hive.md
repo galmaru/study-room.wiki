@@ -9,4 +9,6 @@ HS2는 하나의 프로세스로서, Thrift 기반의 하이브 서버(TCP 혹�
 
 https://cwiki.apache.org/confluence/display/Hive/HiveServer2+Overview
 
+### 유용한 링크
+
 [하이브 아키텍쳐](https://cwiki.apache.org/confluence/display/Hive/Design#Design-Compiler)
